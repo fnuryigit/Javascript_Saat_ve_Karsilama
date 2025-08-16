@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Javascript Saat ve Karşılama</title>
+  <style>
+    body {
+      background-color: black;
+      color: orange;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      margin-top: 100px;
+    }
+    h1, h2, h3 {
+      margin: 10px;
+    }
+    #clock {
+      font-size: 30px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>KODLUYORUZ</h1>
+  <h2 id="greeting"></h2>
+  <div id="clock"></div>
+  <h3 id="date"></h3>
+  <p>Kodluyoruz Frontend Web Development Patikası'nın Javascript bölümü 1. Ödevindesiniz.</p>
+
+  <script>
+    // Kullanıcıdan isim al
+    let userName = prompt("Lütfen isminizi giriniz:");
+    let greeting = document.getElementById("greeting");
+    greeting.innerHTML = `Merhaba, ${userName}! Hoş geldin!`;
+
+    // Saat ve gün gösterme
+    function showTime() {
+      let now = new Date();
+
+      // Saat
+      let hours = String(now.getHours()).padStart(2, '0');
+      let minutes = String(now.getMinutes()).padStart(2, '0');
+      let seconds = String(now.getSeconds()).padStart(2, '0');
+      document.getElementById("clock").innerHTML = `${hours}:${minutes}:${seconds}`;
+
+      // Gün
+      const days = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
+      let dayName = days[now.getDay()];
+      document.getElementById("date").innerHTML = dayName;
+    }
+
+    // Her 1 saniyede güncelle
+    setInterval(showTime, 1000);
+    showTime();
+  </script>
+</body>
+</html>
