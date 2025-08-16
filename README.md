@@ -15,6 +15,8 @@ Bu proje, JavaScript ile geliştirilmiş basit bir uygulamadır.
 3. Karşılama ekranında isminiz, gün ve saat gösterilecektir.
 
 Buradaki linkten siteye ulaşabilirsiniz 
+https://fnuryigit.github.io/Javascript_Saat_ve_Karsilama/
+
 
 
 
